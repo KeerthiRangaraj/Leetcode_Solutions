@@ -9,11 +9,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/KeerthiRangaraj/Leetcode_Solutions/tree/master/0169-majority-element) |
 | [0283-move-zeroes](https://github.com/KeerthiRangaraj/Leetcode_Solutions/tree/master/0283-move-zeroes) |
 | [0977-squares-of-a-sorted-array](https://github.com/KeerthiRangaraj/Leetcode_Solutions/tree/master/0977-squares-of-a-sorted-array) |
+| [2404-most-frequent-even-element](https://github.com/KeerthiRangaraj/Leetcode_Solutions/tree/master/2404-most-frequent-even-element) |
 | [2460-apply-operations-to-an-array](https://github.com/KeerthiRangaraj/Leetcode_Solutions/tree/master/2460-apply-operations-to-an-array) |
 ## Hash Table
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/KeerthiRangaraj/Leetcode_Solutions/tree/master/0169-majority-element) |
+| [2404-most-frequent-even-element](https://github.com/KeerthiRangaraj/Leetcode_Solutions/tree/master/2404-most-frequent-even-element) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -27,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/KeerthiRangaraj/Leetcode_Solutions/tree/master/0169-majority-element) |
+| [2404-most-frequent-even-element](https://github.com/KeerthiRangaraj/Leetcode_Solutions/tree/master/2404-most-frequent-even-element) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
