@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0169-majority-element](https://github.com/KeerthiRangaraj/Leetcode_Solutions/tree/master/0169-majority-element) |
 | [0283-move-zeroes](https://github.com/KeerthiRangaraj/Leetcode_Solutions/tree/master/0283-move-zeroes) |
+| [2460-apply-operations-to-an-array](https://github.com/KeerthiRangaraj/Leetcode_Solutions/tree/master/2460-apply-operations-to-an-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -30,4 +31,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0283-move-zeroes](https://github.com/KeerthiRangaraj/Leetcode_Solutions/tree/master/0283-move-zeroes) |
+| [2460-apply-operations-to-an-array](https://github.com/KeerthiRangaraj/Leetcode_Solutions/tree/master/2460-apply-operations-to-an-array) |
+## Simulation
+|  |
+| ------- |
+| [2460-apply-operations-to-an-array](https://github.com/KeerthiRangaraj/Leetcode_Solutions/tree/master/2460-apply-operations-to-an-array) |
 <!---LeetCode Topics End-->
