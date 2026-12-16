@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/KeerthiRangaraj/Leetcode_Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0169-majority-element](https://github.com/KeerthiRangaraj/Leetcode_Solutions/tree/master/0169-majority-element) |
 | [0283-move-zeroes](https://github.com/KeerthiRangaraj/Leetcode_Solutions/tree/master/0283-move-zeroes) |
 | [2460-apply-operations-to-an-array](https://github.com/KeerthiRangaraj/Leetcode_Solutions/tree/master/2460-apply-operations-to-an-array) |
@@ -30,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/KeerthiRangaraj/Leetcode_Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0283-move-zeroes](https://github.com/KeerthiRangaraj/Leetcode_Solutions/tree/master/0283-move-zeroes) |
 | [2460-apply-operations-to-an-array](https://github.com/KeerthiRangaraj/Leetcode_Solutions/tree/master/2460-apply-operations-to-an-array) |
 ## Simulation
