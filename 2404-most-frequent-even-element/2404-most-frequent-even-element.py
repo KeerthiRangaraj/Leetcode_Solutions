@@ -11,7 +11,7 @@ class Solution(object):
         if not count:
             return -1
         max_frequency=max(count.values())
-        result=float('inf')
+        result=''
         for key,value in count.items():
             if value == max_frequency:
                 result=min(result,key)
