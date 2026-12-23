@@ -7,4 +7,4 @@ class Solution(object):
         
         l=s.split()
         l=l[::-1]
-        return " ".join(l)
+        return join(l)
