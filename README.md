@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0151-reverse-words-in-a-string](https://github.com/KeerthiRangaraj/Leetcode_Solutions/tree/master/0151-reverse-words-in-a-string) |
 | [0189-rotate-array](https://github.com/KeerthiRangaraj/Leetcode_Solutions/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/KeerthiRangaraj/Leetcode_Solutions/tree/master/0283-move-zeroes) |
+| [0647-palindromic-substrings](https://github.com/KeerthiRangaraj/Leetcode_Solutions/tree/master/0647-palindromic-substrings) |
 | [0977-squares-of-a-sorted-array](https://github.com/KeerthiRangaraj/Leetcode_Solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [2460-apply-operations-to-an-array](https://github.com/KeerthiRangaraj/Leetcode_Solutions/tree/master/2460-apply-operations-to-an-array) |
 ## Simulation
@@ -69,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/KeerthiRangaraj/Leetcode_Solutions/tree/master/0005-longest-palindromic-substring) |
 | [0053-maximum-subarray](https://github.com/KeerthiRangaraj/Leetcode_Solutions/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/KeerthiRangaraj/Leetcode_Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0647-palindromic-substrings](https://github.com/KeerthiRangaraj/Leetcode_Solutions/tree/master/0647-palindromic-substrings) |
 ## Math
 |  |
 | ------- |
@@ -89,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/KeerthiRangaraj/Leetcode_Solutions/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/KeerthiRangaraj/Leetcode_Solutions/tree/master/0151-reverse-words-in-a-string) |
 | [0459-repeated-substring-pattern](https://github.com/KeerthiRangaraj/Leetcode_Solutions/tree/master/0459-repeated-substring-pattern) |
+| [0647-palindromic-substrings](https://github.com/KeerthiRangaraj/Leetcode_Solutions/tree/master/0647-palindromic-substrings) |
 | [0686-repeated-string-match](https://github.com/KeerthiRangaraj/Leetcode_Solutions/tree/master/0686-repeated-string-match) |
 ## String Matching
 |  |
