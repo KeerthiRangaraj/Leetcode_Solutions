@@ -5,11 +5,10 @@ class Solution(object):
         :rtype: bool
         """
         n=len(nums)
-        nums.sort()
-        if n==1:
-            return False
-        for i in range(n-1):
-            if nums[i]==nums[i+1]:
+        seen=set()
+        for i in range(n):
+            if nums[i] in seen:
                 return True
-            
+            seen.add(nums[i])
         return False
+       
