@@ -2,17 +2,10 @@ import random
 
 class Solution(object):
     def __init__(self, head):
-        self.head = head
+        self.arr = []
+        while head:
+            self.arr.append(head.val)
+            head = head.next
 
     def getRandom(self):
-        ans = 0
-        p, i = self.head, 0
-
-        while p:
-            if random.randint(0, i) == 0:
-                ans = p.val
-
-            p = p.next
-            i += 1
-
-        return ans
+        return random.choice(self.arr)
