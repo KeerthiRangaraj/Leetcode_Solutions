@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/KeerthiRangaraj/Leetcode_Solutions/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/KeerthiRangaraj/Leetcode_Solutions/tree/master/0283-move-zeroes) |
 | [0303-range-sum-query-immutable](https://github.com/KeerthiRangaraj/Leetcode_Solutions/tree/master/0303-range-sum-query-immutable) |
+| [0724-find-pivot-index](https://github.com/KeerthiRangaraj/Leetcode_Solutions/tree/master/0724-find-pivot-index) |
 | [0977-squares-of-a-sorted-array](https://github.com/KeerthiRangaraj/Leetcode_Solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [2404-most-frequent-even-element](https://github.com/KeerthiRangaraj/Leetcode_Solutions/tree/master/2404-most-frequent-even-element) |
 | [2460-apply-operations-to-an-array](https://github.com/KeerthiRangaraj/Leetcode_Solutions/tree/master/2460-apply-operations-to-an-array) |
@@ -139,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/KeerthiRangaraj/Leetcode_Solutions/tree/master/0238-product-of-array-except-self) |
 | [0303-range-sum-query-immutable](https://github.com/KeerthiRangaraj/Leetcode_Solutions/tree/master/0303-range-sum-query-immutable) |
+| [0724-find-pivot-index](https://github.com/KeerthiRangaraj/Leetcode_Solutions/tree/master/0724-find-pivot-index) |
 ## Manacher
 |  |
 | ------- |
