@@ -1,21 +1,15 @@
 class Solution(object):
     def twoSum(self, numbers, target):
-        n = len(numbers)
-
-        i = 0
-        j = n - 1
-
-        while i < j:
-            total = numbers[i] + numbers[j]
-
-            if total == target:
-                return [i+1, j+1]
-
-            elif total < target:
-                i += 1
-
+        n=len(numbers)
+        l=0
+        r=n-1
+        while l<r:
+            total=numbers[l]+numbers[r]
+            if total==target:
+                return [l+1, r+1]
+            elif total<target:
+                l+=1
             else:
-                j -= 1
-
+                r-=1
         return []
         
