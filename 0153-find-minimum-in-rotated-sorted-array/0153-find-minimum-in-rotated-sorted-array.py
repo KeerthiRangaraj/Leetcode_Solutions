@@ -1,9 +1,25 @@
-class Solution(object):
+class Solution:
     def findMin(self, nums):
         """
         :type nums: List[int]
         :rtype: int
         """
-        nums.sort()
-        return nums[0]
-        
+       
+        left, right = 0, len(nums)-1
+                
+
+        while left < right:
+           
+            mid = (left + right) // 2
+                        
+                        
+            if nums[mid] > nums[right]:
+                
+                left = mid + 1
+
+            else:
+               
+                right = mid
+                
+       
+        return nums[left]
